@@ -1,5 +1,7 @@
 # MSP MCP Registry
 
+> **No longer maintained (13/12/2026).** Tabby9 removed its Connectors panel in version 0.5.27, because keeping a catalogue of MCP servers safe needs every update of every server reviewed, continually, and that can't be promised. The pins, scopes and review notes here are frozen and **will not be updated**: don't rely on them for new installs. If you need one of these servers, install it from its vendor's own instructions and review it yourself. This repository is archived and read-only.
+
 A curated, pinned, human-reviewed list of MCP servers for the tools MSPs run — PSA, RMM, documentation, security, M365, distribution — for use with Claude Code. Published by [PurpleFusion](https://purplefusion.com.au) and read by the Tabby9 **Connectors** panel.
 
 This registry does **not** host or build servers. It points at servers that already exist (WYRE's `msp-claude-plugins`, Servosity's `msp-skills`, vendor-official servers) and adds what they don't have:
